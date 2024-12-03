@@ -5,10 +5,10 @@
 
 [Availability Tests](AVALIABILITY_TEST)
 
-[DATABASE](DATABASE)
+[Database](DATABASE)
 
 [Deploying & Teardown](DEPLOY_TEARDOWN)
 
-[MANUAL](MANUAL)
+[Manual](MANUAL)
 
-[TESTS](TESTS)
+[Tests](TESTS)
